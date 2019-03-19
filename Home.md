@@ -7,4 +7,4 @@ Welcome to the hubehua wiki!
 * [鄂城话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
 * [黄冈话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
 ## 正字
-* [颚东官话正字](https://github.com/yuxifongfei/hubehua/wiki/正字#颚东官话正字)
+* [颚东官话正字](https://github.com/yuxifongfei/hubehua/wiki/%E9%A2%9A%E4%B8%9C%E5%AE%98%E8%AF%9D%E6%AD%A3%E5%AD%97)
