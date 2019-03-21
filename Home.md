@@ -9,4 +9,4 @@ Welcome to the hubehua wiki!
 ## 正字
 * [鄂东官话正字](https://github.com/yuxifongfei/hubehua/wiki/%E9%84%82%E4%B8%9C%E5%AE%98%E8%AF%9D%E6%AD%A3%E5%AD%97)
 ## 资源
-[自取](https://github.com/yuxifongfei/hubehuaziyuan)
+* [汉音集字](https://github.com/yuxifongfei/hubehuaziyuan/raw/master/hankowsyllabary00inglgoog.pdf)
