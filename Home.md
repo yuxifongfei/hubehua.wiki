@@ -3,9 +3,9 @@ Welcome to the hubehua wiki!
 ***
 
 ## 拼音方案
-* [武汉话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
-* [鄂城话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
-* [黄冈话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
+* [武汉话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E6%AD%A6%E6%B1%89%E8%AF%9D)
+* [鄂城话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E9%84%82%E5%9F%8E%E8%AF%9D)
+* [黄冈话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E9%BB%84%E5%86%88%E8%AF%9D)
 ## 正字
 * [鄂东官话正字](https://github.com/yuxifongfei/hubehua/wiki/%E9%84%82%E4%B8%9C%E5%AE%98%E8%AF%9D%E6%AD%A3%E5%AD%97)
 
