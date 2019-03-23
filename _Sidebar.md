@@ -6,7 +6,7 @@
 
 - [正字](https://github.com/yuxifongfei/hubehua/wiki#%E6%AD%A3%E5%AD%97)
   - [鄂东官话正字](https://github.com/yuxifongfei/hubehua/wiki/%E9%84%82%E4%B8%9C%E5%AE%98%E8%AF%9D%E6%AD%A3%E5%AD%97)
-- [声调](https://github.com/yuxifongfei/hubehua/wiki/%E5%A3%B0%E8%B0%83)
+- [声调](https://github.com/yuxifongfei/hubehua/wiki#%E5%A3%B0%E8%B0%83)
 - [资源](https://github.com/yuxifongfei/hubehua/wiki#%E8%B5%84%E6%BA%90)
 - [作者](https://github.com/yuxifongfei/hubehua/wiki#%E4%BD%9C%E8%80%85)
 - [参考文献](https://github.com/yuxifongfei/hubehua/wiki#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE)
