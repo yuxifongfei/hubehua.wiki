@@ -14,4 +14,4 @@ Welcome to the hubehua wiki!
 * [钟祥方言志](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E9%92%9F%E7%A5%A5%E6%96%B9%E8%A8%80%E8%AE%B0.djvu)
 ## 百科作者
 ### [羽随风飞](https://www.zhihu.com/people/yu-sui-feng-fei-81/)
-欢迎湖北方言研究者联系。
+欢迎方言爱好者联系。
