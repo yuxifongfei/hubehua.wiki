@@ -8,6 +8,9 @@ Welcome to the hubehua wiki!
 * [黄冈话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
 ## 正字
 * [鄂东官话正字](https://github.com/yuxifongfei/hubehua/wiki/%E9%84%82%E4%B8%9C%E5%AE%98%E8%AF%9D%E6%AD%A3%E5%AD%97)
+
+鄂东官话主要包括黄孝片除东南瑞穴浔梅四县外的多数点，也包括武汉话。在湖北省大致分别以英山、江夏、应城、广水为四极。黄冈话在分平翘的阶段能代表黄孝片东南四县以外的主流面貌。
+
 ## 声调
 湖北话声调的独特之处及与其他方言的共性。
 
