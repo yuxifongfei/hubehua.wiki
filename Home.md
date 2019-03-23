@@ -13,6 +13,7 @@ Welcome to the hubehua wiki!
 
 ## 声调
 湖北话声调的独特之处及与其他方言的共性。
+* [武汉话调考](https://github.com/yuxifongfei/hubehua/wiki/%E6%AD%A6%E6%B1%89%E8%AF%9D%E8%B0%83%E8%80%83)
 
 [https://github.com/yuxifongfei/hubehua/wiki/%E5%A3%B0%E8%B0%83](https://github.com/yuxifongfei/hubehua/wiki/%E5%A3%B0%E8%B0%83)
 ## 资源
