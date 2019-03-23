@@ -7,3 +7,4 @@
 - [正字](https://github.com/yuxifongfei/hubehua/wiki/%E6%AD%A3%E5%AD%97)
   - [鄂东官话正字](https://github.com/yuxifongfei/hubehua/wiki/%E9%84%82%E4%B8%9C%E5%AE%98%E8%AF%9D%E6%AD%A3%E5%AD%97)
 - [资源](https://github.com/yuxifongfei/hubehua/tree/master/%E8%B5%84%E6%96%99)
+- [作者](https://www.zhihu.com/people/yu-sui-feng-fei-81)
