@@ -9,4 +9,4 @@
 - [声调](https://github.com/yuxifongfei/hubehua/wiki/%E5%A3%B0%E8%B0%83)
 - [资源](https://github.com/yuxifongfei/hubehua/tree/master/%E8%B5%84%E6%96%99)
 - [作者](https://www.zhihu.com/people/yu-sui-feng-fei-81)
-- [参考文献](https://github.com/yuxifongfei/hubehua/wiki/%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE)
+- [参考文献](https://github.com/yuxifongfei/hubehua/wiki#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE)
