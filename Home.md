@@ -28,6 +28,8 @@ Welcome to the hubehua wiki!
 [好贼和坏贼](https://github.com/yuxifongfei/hubehua/wiki/%E5%A5%BD%E8%B4%BC%E5%92%8C%E5%9D%8F%E8%B4%BC)
 
 [大通片的异读](https://github.com/yuxifongfei/hubehua/wiki/%E5%A4%A7%E9%80%9A%E7%89%87%E7%9A%84%E5%BC%82%E8%AF%BB)
+
+[指的入声又读](https://github.com/yuxifongfei/hubehua/wiki/%E6%8C%87%E7%9A%84%E5%85%A5%E5%A3%B0%E5%8F%88%E8%AF%BB)
 ## 资源
 * [汉音集字](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B1%89%E9%9F%B3%E9%9B%86%E5%AD%97.pdf)
 * [湖北方言调查报告](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B9%96%E5%8C%97%E6%96%B9%E8%A8%80%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A.pdf)
