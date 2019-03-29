@@ -24,6 +24,8 @@ Welcome to the hubehua wiki!
 [「遂」在武汉话的三个读音](https://github.com/yuxifongfei/hubehua/wiki/%E3%80%8C%E9%81%82%E3%80%8D%E5%9C%A8%E6%AD%A6%E6%B1%89%E8%AF%9D%E7%9A%84%E4%B8%89%E4%B8%AA%E8%AF%BB%E9%9F%B3)
 
 [大冶话「姑爹」到底是谁？](https://github.com/yuxifongfei/hubehua/wiki/%E5%A4%A7%E5%86%B6%E8%AF%9D%E3%80%8C%E5%A7%91%E7%88%B9%E3%80%8D%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%EF%BC%9F)
+
+[好贼和坏贼](https://github.com/yuxifongfei/hubehua/wiki/%E5%A5%BD%E3%80%8C%E8%B4%BC%E3%80%8D%E5%92%8C%E5%9D%8F%E3%80%8C%E8%B4%BC%E3%80%8D)
 ## 资源
 * [汉音集字](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B1%89%E9%9F%B3%E9%9B%86%E5%AD%97.pdf)
 * [湖北方言调查报告](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B9%96%E5%8C%97%E6%96%B9%E8%A8%80%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A.pdf)
