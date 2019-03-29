@@ -16,6 +16,8 @@ Welcome to the hubehua wiki!
 * [武汉话调考](https://github.com/yuxifongfei/hubehua/wiki/%E6%AD%A6%E6%B1%89%E8%AF%9D%E8%B0%83%E8%80%83)
 ## 杂谈
 [角的异读](https://github.com/yuxifongfei/hubehua/wiki/%E3%80%8C%E8%A7%92%E3%80%8D%E7%9A%84%E5%BC%82%E8%AF%BB)
+
+[「迷信」为什么在黄孝有mei2 xin4的读音？](https://github.com/yuxifongfei/hubehua/wiki/%E3%80%8C%E8%BF%B7%E4%BF%A1%E3%80%8D%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8%E9%BB%84%E5%AD%9D%E6%9C%89mei2-xin4%E7%9A%84%E8%AF%BB%E9%9F%B3%EF%BC%9F)
 ## 资源
 * [汉音集字](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B1%89%E9%9F%B3%E9%9B%86%E5%AD%97.pdf)
 * [湖北方言调查报告](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B9%96%E5%8C%97%E6%96%B9%E8%A8%80%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A.pdf)
