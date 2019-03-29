@@ -25,7 +25,7 @@ Welcome to the hubehua wiki!
 
 [大冶话「姑爹」到底是谁？](https://github.com/yuxifongfei/hubehua/wiki/%E5%A4%A7%E5%86%B6%E8%AF%9D%E3%80%8C%E5%A7%91%E7%88%B9%E3%80%8D%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%EF%BC%9F)
 
-[好贼和坏贼](https://github.com/yuxifongfei/hubehua/wiki/%E5%A5%BD%E3%80%8C%E8%B4%BC%E3%80%8D%E5%92%8C%E5%9D%8F%E3%80%8C%E8%B4%BC%E3%80%8D)
+[好贼和坏贼](https://github.com/yuxifongfei/hubehua/wiki/%E5%A5%BD%E8%B4%BC%E5%92%8C%E5%9D%8F%E8%B4%BC)
 
 [大通片的异读](https://github.com/yuxifongfei/hubehua/wiki/%E5%A4%A7%E9%80%9A%E7%89%87%E7%9A%84%E5%BC%82%E8%AF%BB)
 ## 资源
