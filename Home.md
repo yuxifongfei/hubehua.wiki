@@ -27,7 +27,7 @@ Welcome to the hubehua wiki!
 
 [「遂」在武汉话的三个读音](https://github.com/yuxifongfei/hubehua/wiki/%E3%80%8C%E9%81%82%E3%80%8D%E5%9C%A8%E6%AD%A6%E6%B1%89%E8%AF%9D%E7%9A%84%E4%B8%89%E4%B8%AA%E8%AF%BB%E9%9F%B3)
 
-[武汉话zuan/juan，cuan/quan，suan/xuan](https://github.com/yuxifongfei/hubehua/wiki/%E6%AD%A6%E6%B1%89%E8%AF%9Dzuan-juan%EF%BC%8Ccuan-quan%EF%BC%8Csuan-xuan)
+[武汉话zu-/ju-，cu-/qu-，su-/xu-](https://github.com/yuxifongfei/hubehua/wiki/%E6%AD%A6%E6%B1%89%E8%AF%9Dzu-ju%EF%BC%8Ccu-qu%EF%BC%8Csu-xu)
 
 [大冶话「姑爹」到底是谁？](https://github.com/yuxifongfei/hubehua/wiki/%E5%A4%A7%E5%86%B6%E8%AF%9D%E3%80%8C%E5%A7%91%E7%88%B9%E3%80%8D%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81%EF%BC%9F)
 
