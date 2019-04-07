@@ -15,6 +15,8 @@ Welcome to the hubehua wiki!
 湖北话声调的独特之处及与其他方言的共性。
 * [武汉话调考](https://github.com/yuxifongfei/hubehua/wiki/%E6%AD%A6%E6%B1%89%E8%AF%9D%E8%B0%83%E8%80%83)
 ## 杂谈
+[猫的读音](https://github.com/yuxifongfei/hubehua/wiki/%E7%8C%AB%E7%9A%84%E8%AF%BB%E9%9F%B3)
+
 [角的异读](https://github.com/yuxifongfei/hubehua/wiki/%E3%80%8C%E8%A7%92%E3%80%8D%E7%9A%84%E5%BC%82%E8%AF%BB)
 
 [好贼和坏贼](https://github.com/yuxifongfei/hubehua/wiki/%E5%A5%BD%E8%B4%BC%E5%92%8C%E5%9D%8F%E8%B4%BC)
