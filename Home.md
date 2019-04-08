@@ -86,5 +86,3 @@ Welcome to the hubehua wiki!
 * 刘含茹 2004 《萍乡方言的三身代词》
 * 陈昌仪 1991 《赣方言概要》
 * Karl Hemeling 1907 _Die Nanking Kuanhua_
-* 侯精一 刘丹青 沈超 1997 《南京话音档》
-* 鲍明炜 薛遴 钱泳平 卜玉平 1994 《普通话基础方言基本词汇集语音卷下 南京音系》
