@@ -41,6 +41,7 @@ Welcome to the hubehua wiki!
 
 ## 资源
 * [汉音集字](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B1%89%E9%9F%B3%E9%9B%86%E5%AD%97.pdf)
+* [汉音集字](https://github.com/yuxifongfei/hubehua/blob/master/%E8%B5%84%E6%96%99/%E6%B1%89%E9%9F%B3%E9%9B%86%E5%AD%972.pdf)
 * [湖北方言调查报告](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E6%B9%96%E5%8C%97%E6%96%B9%E8%A8%80%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A.pdf)
 * [钟祥方言记](https://github.com/yuxifongfei/hubehua/raw/master/%E8%B5%84%E6%96%99/%E9%92%9F%E7%A5%A5%E6%96%B9%E8%A8%80%E8%AE%B0.djvu)
 ## 作者
@@ -59,6 +60,7 @@ Welcome to the hubehua wiki!
 * 肖荟 2016 《武汉方言词汇研究》
 * 潘攀 熊一民 1998 《普通话口语与武汉方言》
 * 吴峤 王志芳 罗庆云 郑梦娟 2002 《武汉郊区方言研究》
+* 徐英 2015 《<说文解字>与荆楚方言词语》
 * 杨凯 2014 《鄂东方言词汇与地域文化研究》
 * 詹伯慧 1981 《浠水方言纪要》
 * 万幼斌 2000 《鄂州方言志》
