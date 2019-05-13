@@ -2,7 +2,15 @@
 Welcome to the hubehua wiki!
 ***
 
-## 拼音方案
+## 输入法
+使用[Rime](https://rime.im/)来输入，[具体教程](https://laubonghaudoi.github.io/dialects/)
+* 反查功能（仅电脑）：输入`+普通话拼音，可得到该字的方言拼音，以武汉话为例
+
+* 简繁切换快捷键：F4；
+* o可用uo打出，如可ko kuo；
+* ng-与0-在绝大多数情况下不构成对立，因此可以用0-打出ng-；
+* 数字角标为调类：1阴平2阳平3上声4阴去5阳去6入声，武汉入派阳平，不分阴阳去
+### 拼音方案
 * [武汉话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E6%AD%A6%E6%B1%89%E8%AF%9D)
 * [鄂城话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E9%84%82%E5%9F%8E%E8%AF%9D)
 * [黄冈话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E9%BB%84%E5%86%88%E8%AF%9D)
