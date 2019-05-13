@@ -1,4 +1,5 @@
 [湖北话百科](https://github.com/yuxifongfei/hubehua/wiki)
+- [输入法](https://github.com/yuxifongfei/hubehua/wiki#%E8%BE%93%E5%85%A5%E6%B3%95)
 - [拼音方案](https://github.com/yuxifongfei/hubehua/wiki#%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
   - [武汉话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E6%AD%A6%E6%B1%89%E8%AF%9D)
   - [鄂城话](https://github.com/yuxifongfei/hubehua/wiki/%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88#%E9%84%82%E5%9F%8E%E8%AF%9D)
