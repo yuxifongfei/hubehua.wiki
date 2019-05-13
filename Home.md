@@ -56,7 +56,6 @@ Welcome to the hubehua wiki!
 ## 作者
   知乎：[**羽随风飞**](https://www.zhihu.com/people/yu-sui-feng-fei-81)
 
-  欢迎方言爱好者联系。
 ## 参考文献<div id="Inter-Page"></div>
 * James Addison Ingle 1899 《汉音集字》
 * 赵元任 1948 《湖北方言调查报告》
