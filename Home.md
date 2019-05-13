@@ -6,6 +6,7 @@ Welcome to the hubehua wiki!
 使用[Rime](https://rime.im/)来输入，[具体教程](https://laubonghaudoi.github.io/dialects/)
 * 反查功能（仅电脑）：输入`+普通话拼音，可得到该字的方言拼音，以武汉话为例
 
+![](https://github.com/yuxifongfei/hubehua/blob/master/photos/fanca.png)
 * 简繁切换快捷键：F4；
 * o可用uo打出，如可ko kuo；
 * ng-与0-在绝大多数情况下不构成对立，因此可以用0-打出ng-；
