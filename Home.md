@@ -3,11 +3,11 @@ Welcome to the hubehua wiki!
 ***
 
 ## 输入法
-使用[Rime](https://rime.im/)来输入，[具体教程](https://laubonghaudoi.github.io/dialects/)
+使用[Rime](https://rime.im/)输入，[具体教程](https://laubonghaudoi.github.io/dialects/)
 * 反查功能（仅电脑）：输入`+普通话拼音，可得到该字的方言拼音，以武汉话为例
 
 ![](https://github.com/yuxifongfei/hubehua/blob/master/photos/fanca.png)
-* 简繁切换快捷键：F4；
+* 简繁、全半角切换快捷键：F4；
 * o可用uo打出，如可ko kuo；
 * ng-与0-在绝大多数情况下不构成对立，因此可以用0-打出ng-；
 * 数字角标为调类：1阴平2阳平3上声4阴去5阳去6入声，武汉入派阳平，不分阴阳去
