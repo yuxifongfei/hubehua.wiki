@@ -3,7 +3,7 @@ Welcome to the hubehua wiki!
 ***
 
 ## 输入法
-使用[Rime](https://rime.im/)输入，[具体教程](HanhNgiox.net)
+使用[Rime](https://rime.im/)输入，[具体教程](https://HanhNgiox.net)
 * 反查功能（仅电脑）：输入`+普通话拼音，可得到该字的方言拼音，以武汉话为例
 
 ![](https://github.com/yuxifongfei/hubehua/blob/master/photos/fanca.png)
